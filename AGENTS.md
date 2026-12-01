@@ -16,6 +16,7 @@ Personal site and **hosted Play privacy policies**. Live: https://muhtalipdede.g
 | Legends of the Steppe | `public/apps/legends-of-the-steppe/privacy.html` | `com.muhtalipdede.legendsofthesteppe` |
 | Pop Cascade | `public/apps/pop-cascade/privacy.html` | `com.muhtalipdede.popcascade` |
 | Mall Manager / AVM Müdürü | `public/apps/avm-mudur/privacy.html` | `com.muhtalipdede.avmmudur` |
+| Bosphorus Control / Boğaz Kontrol | `public/apps/bogaz-kontrol/privacy.html` | `com.muhtalipdede.bogazkontrol` |
 
 Apps index: `app/apps/page.tsx` → https://muhtalipdede.github.io/apps
 
