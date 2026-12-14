@@ -42,7 +42,7 @@ type Content = {
   taglineSoftware: string;
   taglineMath: string;
   taglineOss: string;
-  nav: { work: string; openSource: string; apps: string; writing: string; contact: string };
+  nav: { work: string; openSource: string; apps: string; blog: string; writing: string; contact: string };
   hello: string;
   sidebarLead: string;
   sidebarTrail: string;
@@ -107,6 +107,7 @@ export const content: Record<Locale, Content> = {
       work: "Work",
       openSource: "Open Source",
       apps: "Apps",
+      blog: "Essays",
       writing: "Writing",
       contact: "Contact",
     },
@@ -263,6 +264,7 @@ export const content: Record<Locale, Content> = {
       work: "İş",
       openSource: "Açık Kaynak",
       apps: "Uygulamalar",
+      blog: "Denemeler",
       writing: "Yazılar",
       contact: "İletişim",
     },

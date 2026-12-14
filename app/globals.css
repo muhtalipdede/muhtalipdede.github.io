@@ -99,3 +99,54 @@
     }
   }
 }
+
+/* Blog essays (rendered from content/blog/*.md) */
+@layer components {
+  .essay {
+    @apply text-[1.125rem] leading-[1.8] text-ink;
+  }
+  .essay > * + * {
+    @apply mt-6;
+  }
+  .essay h2 {
+    @apply mt-12 font-display text-2xl text-ink;
+  }
+  .essay h3 {
+    @apply mt-10 font-display text-xl text-ink;
+  }
+  .essay a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .essay blockquote {
+    @apply border-l-2 border-line pl-5 font-display italic text-muted;
+  }
+  .essay ul {
+    @apply list-disc pl-6;
+  }
+  .essay ol {
+    @apply list-decimal pl-6;
+  }
+  .essay li + li {
+    @apply mt-2;
+  }
+  .essay hr {
+    @apply my-12 border-0 text-center text-muted;
+  }
+  .essay hr::after {
+    content: "⁂";
+  }
+  .essay img {
+    @apply mx-auto max-w-full;
+  }
+  .essay code {
+    @apply bg-surface px-1 font-mono text-[0.9em];
+  }
+  .essay pre {
+    @apply overflow-x-auto border border-line bg-surface p-4 text-sm;
+  }
+  .essay pre code {
+    @apply p-0;
+  }
+}

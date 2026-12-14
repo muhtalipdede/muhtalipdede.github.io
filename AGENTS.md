@@ -28,3 +28,7 @@ Play Console privacy URL must stay public HTTPS, no login. Source of truth is `p
 2. Fix Actions billing and switch Pages back to **GitHub Actions** workflow deploy.
 
 Do not put `com.sftech.*` on these pages.
+
+## Blog (Denemeler)
+
+Essays live as Markdown in `content/blog/*.md` → `/blog` (index) and `/blog/<file-name>` (post). Copy `content/blog/_sablon.md` to start a new one; front matter: `title`, `date` (YYYY-MM-DD), `summary`, `tags`, optional `draft: true`. Files starting with `_` and drafts are not published. Rendering: `lib/blog.ts` (gray-matter + marked), styles in `.essay` in `app/globals.css`.

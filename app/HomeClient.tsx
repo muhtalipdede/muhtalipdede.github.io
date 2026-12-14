@@ -58,6 +58,7 @@ export default function HomeClient() {
     { href: "#work", label: t.nav.work },
     { href: "#open-source", label: t.nav.openSource },
     { href: "/apps", label: t.nav.apps },
+    { href: "/blog", label: t.nav.blog },
     { href: "#writing", label: t.nav.writing },
     { href: "#contact", label: t.nav.contact },
   ];
@@ -528,6 +529,10 @@ export default function HomeClient() {
                   {" · "}
                   <Link href="/apps" className="hover:text-ink">
                     {t.nav.apps}
+                  </Link>
+                  {" · "}
+                  <Link href="/blog" className="hover:text-ink">
+                    {t.nav.blog}
                   </Link>
                 </p>
               </footer>
