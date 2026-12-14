@@ -39,6 +39,16 @@ Bütün bu destanın kalbinde basit bir istek var: eve dönmek. Ithaka'ya, ailes
 
 Savaşın ve zaferin hikâyesi sanılan şey aslında bir dönüş hikâyesi. Bir yüzle başlayan, bir filoya, bir savaşa, bir insana dönüşen ve en sonunda bir düşünceye ve bir hileye varan bir yolculuk. Belki her insanın hayatı biraz böyledir: büyük olayların içinden geçip sonunda ait olduğu yeri arar.
 
+## Başlangıç ve ev
+
+Eve dönmek için önce bir yerden yola çıkmış olmak gerekir. Peki bizim başlangıcımız neresi?
+
+Bedenimizdeki karbon, kanımızdaki demir, bu dünyada doğmadı. İlk yıldızların içinde, akıl almaz sıcaklıklarda pişti. O yıldızlar ömürlerini tamamlayıp süpernova olarak patladığında, içlerinde ürettikleri her şeyi boşluğa saçtılar. Yeni yıldızlar, yeni gezegenler ve sonunda biz o tozdan doğduk. Yani maddemizin başlangıcı, gökyüzünde bir zamanlar parlayıp sönmüş yıldızlar.
+
+Daha da geriye gidince, yaklaşık 13,8 milyar yıl önceki Büyük Patlama'ya varıyoruz. Bildiğimiz her şeyin başladığı an. Ama orada da bir soru bekliyor: Ondan önce ne vardı? Bunun hâlâ bir cevabı yok. Belki zamanın kendisi orada başladı. Belki de "önce" kelimesi orada anlamını yitiriyor. Odysseus'un hikâyesini Homeros nasıl olayların ortasından başlatıyorsa, biz de kendi hikâyemizin ortasında uyanıyoruz ve başını hiçbir zaman tam olarak göremiyoruz.
+
+Odysseus'un yolculuğu bir daire. Ithaka'dan çıkıyor, Ithaka'ya dönüyor, ama artık başka biri olarak. Belki bizimki de öyle. Yıldızlardan geldik ve bir gün yine yıldız tozuna döneceğiz. Başlangıç ile ev aynı yer olabilir.
+
 ---
 
 *A face... a fleet... a war... a man... a thought... a trick...*
