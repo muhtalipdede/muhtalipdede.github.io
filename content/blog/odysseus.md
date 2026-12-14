@@ -17,6 +17,22 @@ Odysseus bir savaş kahramanı ama aynı zamanda tanrılar tarafından cezaland�
 
 Antik insanın dünyasında tanrılar uzak değildi. Denizin dalgasında, rüzgârın yönünde, bir savaşın sonunda hep onların eli vardı. İnsan ne kadar akıllı, ne kadar cesur olursa olsun, kendinden büyük güçlerin içinde yaşıyordu. Belki de bu yüzden Odysseus'un hikâyesi hâlâ bu kadar tanıdık geliyor. Bugün o güçlere başka adlar veriyoruz ama hepimiz kontrol edemediğimiz şeylerin ortasında yol almaya çalışıyoruz.
 
+## Denizden uzaya
+
+Antik insan kaderini tanrılara bağlıyordu. Biz bugün fizik yasalarına, olasılıklara ve tesadüfe bağlıyoruz. Poseidon'un öfkesinin yerini kütleçekimi, Zeus'un yıldırımının yerini elektrik yükleri aldı. Ama soru aynı kaldı: Bu kadar büyük ve kayıtsız bir şeyin içinde küçük bir insan nasıl yol bulur?
+
+Odysseus'un denizi, onun bildiği dünyanın en uç noktasıydı. Ufkun ötesinde ne olduğunu kimse tam bilmiyordu; her ada yeni bir bilinmezdi. Bizim denizimiz ise uzay. Yıldızlar, galaksiler, ışığın bile milyonlarca yılda aştığı mesafeler. Gemilerimiz artık kürekle değil, roketle ilerliyor, ama bilinmeze doğru açılma cesareti aynı cesaret. Belki her çağın bir Odysseus'u vardır ve her Odysseus kendi denizinde kaybolur.
+
+## Kalypso'nun teklifi
+
+Destanın en sessiz ama belki en derin anı, Kalypso'nun adasında geçiyor. Nymphe Kalypso, Odysseus'u yıllarca yanında tutar ve ona ölümsüzlük teklif eder. Sonsuz gençlik, sonsuz bir hayat, bir tanrıçanın sevgisi. Sadece bir şartla: eve dönmekten vazgeçmek.
+
+Odysseus reddeder. Her gün kıyıya oturup denize bakar ve evini özler. Yaşlanacak bir eşi, ölümlü bir hayatı, sonu olan bir zamanı seçer.
+
+Bu seçimde insan olmaya dair bir şey var. Sonsuzluk kulağa bir armağan gibi gelse de, belki anlamı veren şey sonluluğun kendisidir. Bir şeyin değeri, onu kaybedebilecek olmamızdan gelir. Bir günün kıymeti, günlerin sayılı olmasından. Ölümsüz bir Odysseus'un eve dönmek için hiçbir acelesi olmazdı. Ölümlü olduğu için her yıl önemli, her dalga bir engel, her adım bir anlam taşıyor.
+
+Evren de belki böyle bakmamızı istiyor. Yıldızlar bile doğar ve ölür. Galaksiler bile çarpışır ve dağılır. Sonsuz görünen bu karanlığın içinde her şeyin bir başı ve bir sonu var. Biz de o hikâyenin küçük ama farkında bir parçasıyız.
+
 ## Eve dönmek
 
 Bütün bu destanın kalbinde basit bir istek var: eve dönmek. Ithaka'ya, ailesine, kendine.
